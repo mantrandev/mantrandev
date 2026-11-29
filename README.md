@@ -26,8 +26,6 @@
 ## Working Git
 <img width="951" height="276" alt="GitLab activity" src="assets/gitlab-activity-2026-11.png" />
 
-## Connect
-
 [![X](https://img.shields.io/badge/-@man__1801-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/man_1801)
 [![LinkedIn](https://img.shields.io/badge/-mantrandev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mantran181/)
 [![Email](https://img.shields.io/badge/-mantrandev@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mantrandev@gmail.com)
