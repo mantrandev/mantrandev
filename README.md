@@ -17,6 +17,7 @@
 - ⌨️ **[Mkey](https://github.com/mantrandev/Mkey)** — Lightweight Vietnamese IME for macOS with a native typing experience.
 - ⚙️ **[mydotbot](https://github.com/mantrandev/mydotbot)** — Dotbot-managed dotfiles for shell, AI agents (Claude, Codex, Pi), and shared skills.
 - 🧹 **[mclmm](https://github.com/mantrandev/mclmm)** — Lightweight macOS cleaner CLI. Smart scan, cache/Xcode cleanup, full app uninstall. Single zsh script, zero dependencies.
+- 🪐 **[Mars](https://github.com/mantrandev/mars)** — Lightweight local API client. Requests live in one SQLite file, no account, no cloud. Imports Bruno, Postman and cURL, plus mock servers and OpenAPI. *(Rust, gpui)*
 
 ## Currently
 - 🌱 -Y- 🌱 
