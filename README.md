@@ -18,6 +18,15 @@
 <table>
   <tr>
     <td align="center" valign="top" width="320">
+      <a href="https://github.com/mantrandev/mercury"><img src="assets/solar-system/mercury.png" width="96" alt="Mercury" /></a>
+      <h3>Mercury</h3>
+      <sub>PLANET I · HTTP PROXY</sub>
+      <p>Inspect and rewrite HTTP and HTTPS traffic on macOS. TLS decryption, rules, scripting and a CLI.</p>
+      <img src="https://img.shields.io/badge/-Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+      <img src="https://img.shields.io/badge/-SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
+      <img src="https://img.shields.io/badge/-SwiftNIO-1F2937?style=flat-square" alt="SwiftNIO" />
+    </td>
+    <td align="center" valign="top" width="320">
       <a href="https://github.com/mantrandev/venus"><img src="assets/solar-system/venus.png" width="96" alt="Venus" /></a>
       <h3>Venus</h3>
       <sub>PLANET II · NOTES</sub>
