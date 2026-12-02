@@ -18,7 +18,7 @@
 <table>
   <tr>
     <td align="center" valign="top" width="320">
-      <a href="https://github.com/mantrandev/mercury"><img src="assets/solar-system/mercury.png?v=2" width="96" alt="Mercury" /></a>
+      <a href="https://github.com/mantrandev/mercury"><img src="assets/solar-system/mercury.png?v=3" width="96" alt="Mercury" /></a>
       <h3>Mercury</h3>
       <sub>PLANET I · HTTP PROXY</sub>
       <p>Inspect and rewrite HTTP and HTTPS traffic on macOS. TLS decryption, rules, scripting and a CLI.</p>
