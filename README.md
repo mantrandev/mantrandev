@@ -21,7 +21,7 @@
       <a href="https://github.com/mantrandev/mercury"><img src="assets/solar-system/mercury.png?v=3" width="96" alt="Mercury" /></a>
       <h3>Mercury</h3>
       <sub>PLANET I · HTTP PROXY</sub>
-      <p>Inspect and rewrite HTTP and HTTPS traffic on macOS. TLS decryption, rules, scripting and a CLI.</p>
+      <p>See and change your apps' traffic.</p>
       <img src="https://img.shields.io/badge/-Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
       <img src="https://img.shields.io/badge/-SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
       <img src="https://img.shields.io/badge/-SwiftNIO-1F2937?style=flat-square" alt="SwiftNIO" />
@@ -30,7 +30,7 @@
       <a href="https://github.com/mantrandev/venus"><img src="assets/solar-system/venus.png" width="96" alt="Venus" /></a>
       <h3>Venus</h3>
       <sub>PLANET II · NOTES</sub>
-      <p>Markdown notes with nested notebooks, tags, full-text search and a split preview with KaTeX math.</p>
+      <p>Local-first notes with fast search.</p>
       <img src="https://img.shields.io/badge/-Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
       <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
       <img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
@@ -39,7 +39,7 @@
       <a href="https://github.com/mantrandev/mars"><img src="assets/solar-system/mars.png" width="96" alt="Mars" /></a>
       <h3>Mars</h3>
       <sub>PLANET IV · API CLIENT</sub>
-      <p>Collections, environments, mock servers and OpenAPI. Imports Bruno, Postman and cURL.</p>
+      <p>Send requests and mock APIs.</p>
       <img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
       <img src="https://img.shields.io/badge/-gpui-B7410E?style=flat-square" alt="gpui" />
     </td>
