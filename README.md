@@ -13,7 +13,7 @@
 
 ## ☀️ Solar System
 
-<p>Daily dev tools I build for myself. One planet per app, all local-first: no account, no cloud.</p>
+<p>Daily dev tools I build for myself.</p>
 
 <table>
   <tr>
