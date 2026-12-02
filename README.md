@@ -13,16 +13,29 @@
 
 ## ☀️ Solar System
 
-My daily dev tools. One planet per app, all local-first: no account, no cloud.
+<p>Daily dev tools I build for myself. One planet per app, all local-first: no account, no cloud.</p>
 
-```
-☀ ── ☿ ── ♀ Venus ── ⊕ ── ♂ Mars ── ♃ ── ♄ ── ⛢ ── ♆
-```
-
-| Planet | App | Stack |
-| --- | --- | --- |
-| ♀ **[Venus](https://github.com/mantrandev/venus)** | Markdown notes. Nested notebooks, tags, full-text search, split preview with KaTeX math. | Tauri · React · Rust |
-| ♂ **[Mars](https://github.com/mantrandev/mars)** | API client. Collections, environments, mock servers, OpenAPI. Imports Bruno, Postman and cURL. | Rust · gpui |
+<table>
+  <tr>
+    <td align="center" valign="top" width="320">
+      <a href="https://github.com/mantrandev/venus"><img src="assets/solar-system/venus.png" width="96" alt="Venus" /></a>
+      <h3>Venus</h3>
+      <sub>PLANET II · NOTES</sub>
+      <p>Markdown notes with nested notebooks, tags, full-text search and a split preview with KaTeX math.</p>
+      <img src="https://img.shields.io/badge/-Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+      <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+    </td>
+    <td align="center" valign="top" width="320">
+      <a href="https://github.com/mantrandev/mars"><img src="assets/solar-system/mars.png" width="96" alt="Mars" /></a>
+      <h3>Mars</h3>
+      <sub>PLANET IV · API CLIENT</sub>
+      <p>Collections, environments, mock servers and OpenAPI. Imports Bruno, Postman and cURL.</p>
+      <img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/-gpui-B7410E?style=flat-square" alt="gpui" />
+    </td>
+  </tr>
+</table>
 
 ## Projects
 
