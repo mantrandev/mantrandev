@@ -17,31 +17,20 @@
 
 <table>
   <tr>
-    <td align="center" valign="top" width="320">
-      <a href="https://github.com/mantrandev/mercury"><img src="assets/solar-system/mercury.png?v=3" width="96" alt="Mercury" /></a>
-      <h3>Mercury</h3>
-      <sub>PLANET I · HTTP PROXY</sub>
-      <p>See and change your apps' traffic.</p>
-      <img src="https://img.shields.io/badge/-Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-      <img src="https://img.shields.io/badge/-SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
-      <img src="https://img.shields.io/badge/-SwiftNIO-1F2937?style=flat-square" alt="SwiftNIO" />
+    <td align="center" width="240">
+      <a href="https://github.com/mantrandev/mercury"><img src="assets/solar-system/mercury.png?v=2" width="80" alt="Mercury" /></a><br />
+      <b>Mercury</b><br />
+      See and change your apps' traffic.
     </td>
-    <td align="center" valign="top" width="320">
-      <a href="https://github.com/mantrandev/venus"><img src="assets/solar-system/venus.png" width="96" alt="Venus" /></a>
-      <h3>Venus</h3>
-      <sub>PLANET II · NOTES</sub>
-      <p>Local-first notes with fast search.</p>
-      <img src="https://img.shields.io/badge/-Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
-      <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+    <td align="center" width="240">
+      <a href="https://github.com/mantrandev/venus"><img src="assets/solar-system/venus.png" width="80" alt="Venus" /></a><br />
+      <b>Venus</b><br />
+      Local-first notes with fast search.
     </td>
-    <td align="center" valign="top" width="320">
-      <a href="https://github.com/mantrandev/mars"><img src="assets/solar-system/mars.png" width="96" alt="Mars" /></a>
-      <h3>Mars</h3>
-      <sub>PLANET IV · API CLIENT</sub>
-      <p>Send requests and mock APIs.</p>
-      <img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-      <img src="https://img.shields.io/badge/-gpui-B7410E?style=flat-square" alt="gpui" />
+    <td align="center" width="240">
+      <a href="https://github.com/mantrandev/mars"><img src="assets/solar-system/mars.png" width="80" alt="Mars" /></a><br />
+      <b>Mars</b><br />
+      Send requests and mock APIs.
     </td>
   </tr>
 </table>
