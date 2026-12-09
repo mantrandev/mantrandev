@@ -17,20 +17,25 @@
 
 <table>
   <tr>
-    <td align="center" width="240">
+    <td align="center" width="210">
       <a href="https://github.com/mantrandev/mercury"><img src="assets/solar-system/mercury.png?v=2" width="80" alt="Mercury" /></a><br />
       <b>Mercury</b><br />
       See and change your apps' traffic.
     </td>
-    <td align="center" width="240">
+    <td align="center" width="210">
       <a href="https://github.com/mantrandev/venus"><img src="assets/solar-system/venus.png" width="80" alt="Venus" /></a><br />
       <b>Venus</b><br />
       Local-first notes with fast search.
     </td>
-    <td align="center" width="240">
+    <td align="center" width="210">
       <a href="https://github.com/mantrandev/mars"><img src="assets/solar-system/mars.png" width="80" alt="Mars" /></a><br />
       <b>Mars</b><br />
       Send requests and mock APIs.
+    </td>
+    <td align="center" width="210">
+      <a href="https://github.com/mantrandev/neptune"><img src="assets/solar-system/neptune.png" width="80" alt="Neptune" /></a><br />
+      <b>Neptune</b><br />
+      Capture and mark up your screen.
     </td>
   </tr>
 </table>
