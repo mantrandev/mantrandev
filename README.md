@@ -33,7 +33,7 @@
       Send requests and mock APIs.
     </td>
     <td align="center" width="210">
-      <a href="https://github.com/mantrandev/neptune"><img src="assets/solar-system/neptune.png" width="80" alt="Neptune" /></a><br />
+      <a href="https://github.com/mantrandev/neptune"><img src="assets/solar-system/neptune.png?v=2" width="80" alt="Neptune" /></a><br />
       <b>Neptune</b><br />
       Capture and mark up your screen.
     </td>
